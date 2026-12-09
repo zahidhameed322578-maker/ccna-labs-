@@ -1,4 +1,4 @@
-# ccna-labs-
+
 # CCNA Labs
 
 Hands-on labs from my CCNA 200-301 journey — built in Cisco Packet Tracer, 1 hour a day.
