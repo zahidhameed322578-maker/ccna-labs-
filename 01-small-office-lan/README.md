@@ -13,10 +13,10 @@ Hands-on labs from my CCNA 200-301 journey — built in Cisco Packet Tracer, 1 h
 | Device | Address | Notes |
 |---|---|---|
 | SW1 (2960) — SVI VLAN 1 | 192.168.1.2 /24 | Management address for SSH |
-| PC1 | 192.168.1.11 /24 | Gateway: 192.168.1.1 (reserved for a future router) |
-| PC2 | 192.168.1.12 /24 | Gateway: 192.168.1.1 |
-| PC3 | 192.168.1.13 /24 | Gateway: 192.168.1.1 |
-| PC4 | 192.168.1.14 /24 | Gateway: 192.168.1.1 |
+| PC1 | 192.168.1.2 /24 | Gateway: 192.168.1.1 (reserved for a future router) |
+| PC2 | 192.168.1.3 /24 | Gateway: 192.168.1.1 |
+| PC3 | 192.168.1.4 /24 | Gateway: 192.168.1.1 |
+| PC4 | 192.168.1.5 /24 | Gateway: 192.168.1.1 |
 
 **What I configured:**
 - Hostname, encrypted passwords and banner on SW1
